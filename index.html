@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Phan Khánh Toàn - Kỹ năng số Portfolio</title>
+</head>
+<body>
+
+   <!-- ================= SIDEBAR (BÊN TRÁI - CỐ ĐỊNH) ================= -->
+   <div class="sidebar">
+      <div class="sidebar__profile">
+         <img src="assets/img/perfil.png" alt="Ảnh đại diện" class="sidebar__avatar">
+         <h1 class="sidebar__name">Phan Khánh Toàn</h1>
+         <h3 class="sidebar__title">Sinh viên VNU-UET</h3>
+      </div>
+
+      <!-- Menu cập nhật chuẩn theo 3 phần yêu cầu của đề bài -->
+      <nav class="sidebar__nav">
+         <ul>
+            <li><a href="#about"><i class="ri-user-line"></i> 1. Giới thiệu</a></li>
+            <li><a href="#projects"><i class="ri-folder-open-line"></i> 2. Các Dự án bài tập</a></li>
+            <li><a href="#summary"><i class="ri-article-line"></i> 3. Tổng kết</a></li>
+         </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+         <p>© 2026 Phan Khánh Toàn - UET.</p>
+      </div>
+   </div>
+
+   <!-- ================= MAIN CONTENT (BÊN PHẢI - CUỘN ĐƯỢC) ================= -->
+   <div class="main-content">
+
+      <!--==================== 1. TRANG GIỚI THIỆU ====================-->
+      <section class="about section" id="about">
+         <h2 class="section__title">1. Giới thiệu bản thân</h2>
+         <span class="section__subtitle">Hồ sơ cá nhân & Mục tiêu Portfolio</span>
+
+         <div class="about__container container grid">
+            <div class="about__data">
+               <!-- Yêu cầu 1: Họ tên, ngành học, sở thích -->
+               <p class="about__description" style="margin-bottom: 1rem;">
+                  <strong>Họ và tên:</strong> Phan Khánh Toàn <br>
+                  <strong>Ngành học:</strong> Công nghệ thông tin - Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội (VNU-UET). <br>
+                  <strong>Sở thích:</strong> Nghiên cứu cơ chế vận hành hệ thống (Game Mechanics & Modding), tối ưu phần cứng máy tính và lắp ráp mô hình hình học không gian (Gunpla).
+               </p>
+               
+               <!-- Yêu cầu 2: Mục tiêu học tập và định hướng -->
+               <p class="about__description" style="margin-bottom: 1rem;">
+                  <strong>Mục tiêu học tập & Định hướng:</strong> Nắm vững các kiến thức cốt lõi về cấu trúc dữ liệu và giải thuật (qua hai ngôn ngữ C và Python), đồng thời xây dựng tư duy phân tích hệ thống máy tính vững chắc để trở thành một kỹ sư phần mềm chuyên nghiệp trong tương lai.
+               </p>
+
+               <!-- Yêu cầu 3: Mục tiêu của Portfolio -->
+               <p class="about__description">
+                  <strong>Mục tiêu của Portfolio này:</strong> Được xây dựng nhằm lưu trữ, hệ thống hóa và trình bày một cách trực quan toàn bộ các sản phẩm bài tập, kỹ năng số và năng lực công nghệ mà bản thân đã tích lũy và hoàn thành trong suốt quá trình học tập môn học.
+               </p>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== 2. TRANG DỰ ÁN ====================-->
+      <section class="projects section" id="projects">
+         <h2 class="section__title">2. Tập hợp các bài tập đã hoàn thành</h2>
+         <span class="section__subtitle">Danh sách sản phẩm thực hành theo tiến độ môn học</span>
+
+         <!-- Bộ lọc dự án chuẩn theo cấu trúc lưới phân loại (Giống ảnh mẫu image_4d64e4.jpg) -->
+         <div class="projects__filters">
+            <span class="projects__item active-product" data-filter="all">TẤT CẢ BÀI TẬP</span>
+            <span class="projects__item" data-filter=".ha-tang">HẠ TẦNG & DỮ LIỆU</span>
+            <span class="projects__item" data-filter=".moi-truong-so">MÔI TRƯỜNG SỐ</span>
+         </div>
+
+         <!-- Lưới chứa đúng 6 bài tập theo yêu cầu trong ảnh image_4cd248.jpg -->
+         <div class="projects__container container grid">
+            
+            <!-- Bài tập 1 -->
+            <article class="projects__card mix ha-tang">
+               <div class="projects__data">
+                  <h3 class="projects__title">Bài tập 1 - Bài 1: Máy tính và các thiết bị ngoại vi</h3>
+                  <p class="projects__description">
+                     <strong>Mục tiêu:</strong> Hiểu cấu trúc phần cứng, nguyên lý kết nối và tối ưu thiết bị ngoại vi máy tính. <br>
+                     <strong>Tóm tắt:</strong> Phân tích thông số phần cứng thiết bị. <br>
+                     <a href="assets/document/baitap1.pdf" target="_blank" class="button__link"><i class="ri-file-pdf-line"></i> Xem file sản phẩm (PDF)</a>
+                  </p>
+               </div>
+            </article>
+
+            <!-- Bài tập 2 -->
+            <article class="projects__card mix ha-tang">
+               <div class="projects__data">
+                  <h3 class="projects__title">Bài tập 2 - Bài 2: Khai thác dữ liệu và thông tin</h3>
+                  <p class="projects__description">
+                     <strong>Mục tiêu:</strong> Làm quen với các công cụ tìm kiếm nâng cao và xử lý thông tin số. <br>
+                     <strong>Tóm tắt:</strong> Thực hành phân tích dữ liệu, tìm kiếm tài liệu chuẩn khoa học. <br>
+                     <a href="assets/document/baitap2.pdf" target="_blank" class="button__link"><i class="ri-file-pdf-line"></i> Xem file sản phẩm (PDF)</a>
+                  </p>
+               </div>
+            </article>
+
+            <!-- Bài tập 3 -->
+            <article class="projects__card mix ha-tang">
+               <div class="projects__data">
+                  <h3 class="projects__title">Bài tập 2 - Bài 3: Tổng quan về trí tuệ nhân tạo</h3>
+                  <p class="projects__description">
+                     <strong>Mục tiêu:</strong> Tiếp cận khái niệm cơ bản về AI và ứng dụng AI hỗ trợ đời sống. <br>
+                     <strong>Tóm tắt:</strong> Nghiên cứu và thực hành tương tác, ra lệnh hiệu quả cho các AI Agent. <br>
+                     <a href="assets/document/baitap3.pdf" target="_blank" class="button__link"><i class="ri-file-pdf-line"></i> Xem file sản phẩm (PDF)</a>
+                  </p>
+               </div>
+            </article>
+
+            <!-- Bài tập 4 -->
+            <article class="projects__card mix moi-truong-so">
+               <div class="projects__data">
+                  <h3 class="projects__title">Bài tập 3 - Bài 4: Giao tiếp và hợp tác trong môi trường số</h3>
+                  <p class="projects__description">
+                     <strong>Mục tiêu:</strong> Phát triển kỹ năng làm việc nhóm từ xa qua nền tảng đám mây số. <br>
+                     <strong>Tóm tắt:</strong> Thực hành quản lý tác vụ và chia sẻ thông tin cộng tác trực tuyến. <br>
+                     <a href="assets/document/baitap4.pdf" target="_blank" class="button__link"><i class="ri-file-pdf-line"></i> Xem file sản phẩm (PDF)</a>
+                  </p>
+               </div>
+            </article>
+
+            <!-- Bài tập 5 -->
+            <article class="projects__card mix moi-truong-so">
+               <div class="projects__data">
+                  <h3 class="projects__title">Bài tập 2 - Bài 5: Sáng tạo nội dung số</h3>
+                  <p class="projects__description">
+                     <strong>Mục tiêu:</strong> Học cách biên tập văn bản, thiết kế hình ảnh cấu trúc trang Portfolio cá nhân. <br>
+                     <strong>Tóm tắt:</strong> Thiết lập toàn bộ khung layout mã nguồn trang Portfolio thực tế. <br>
+                     <a href="assets/document/baitap5.pdf" target="_blank" class="button__link"><i class="ri-file-pdf-line"></i> Xem file sản phẩm (PDF)</a>
+                  </p>
+               </div>
+            </article>
+
+            <!-- Bài tập 6 -->
+            <article class="projects__card mix moi-truong-so">
+               <div class="projects__data">
+                  <h3 class="projects__title">Bài tập 4 - Bài 6: An toàn và liêm chính học thuật...</h3>
+                  <p class="projects__description">
+                     <strong>Mục tiêu:</strong> Nhận thức về bản quyền số, bảo mật dữ liệu cá nhân và trích dẫn khoa học chuẩn mực. <br>
+                     <strong>Tóm tắt:</strong> Thực hành trích dẫn nguồn tài liệu tham khảo tự động. <br>
+                     <a href="assets/document/baitap6.pdf" target="_blank" class="button__link"><i class="ri-file-pdf-line"></i> Xem file sản phẩm (PDF)</a>
+                  </p>
+               </div>
+            </article>
+
+         </div>
+      </section>
+
+      <!--==================== 3. TRANG TỔNG KẾT ====================-->
+      <section class="summary section" id="summary">
+         <h2 class="section__title">3. Tổng kết dự án Portfolio</h2>
+         <span class="section__subtitle">Nhìn nhận lại quá trình học tập</span>
+
+         <div class="about__container container grid">
+            <div class="about__data">
+               <!-- Yêu cầu 1: Trải nghiệm và cảm nhận -->
+               <p class="about__description" style="margin-bottom: 1rem;">
+                  <strong>Trải nghiệm & Cảm nhận:</strong> Quá trình xây dựng trang Portfolio cá nhân này mang lại cho mình trải nghiệm thực tế rất giá trị. Nó không chỉ giúp mình biết cách lưu trữ sản phẩm một cách hệ thống mà còn rèn luyện tư duy thiết kế giao diện sao cho người xem dễ tiếp cận nhất.
+               </p>
+
+               <!-- Yêu cầu 2: Kiến thức và kỹ năng quan trọng nhất học được -->
+               <p class="about__description" style="margin-bottom: 1rem;">
+                  <strong>Kiến thức & Kỹ năng cốt lõi học được:</strong> Hiểu sâu sắc hơn về hạ tầng số, các nguyên tắc liêm chính học thuật khi tìm kiếm tài liệu, và đặc biệt là cải thiện đáng kể kỹ năng sử dụng Git/GitHub để quản lý mã nguồn, kết hợp chỉnh sửa cấu trúc HTML/CSS thực tế.
+               </p>
+
+               <!-- Yêu cầu 3: Điểm tâm đắc và thách thức gặp phải -->
+               <p class="about__description">
+                  <strong>Điểm tâm đắc & Thách thức:</strong> Điểm mình tâm đắc nhất là đã tự tay chuyển đổi và kết hợp thành công giao diện chia đôi màn hình hiện đại kèm bộ lọc tương tác mượt mà. Thách thức lớn nhất ban đầu là việc kiểm soát, tối ưu các thuộc tính CSS để các khối nội dung không bị ghi đè hay vỡ bố cục, nhưng mình đã giải quyết triệt để.
+               </p>
+            </div>
+         </div>
+      </section>
+
+   </div>
+
+   <!--=============== MIXITUP FILTER ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>
